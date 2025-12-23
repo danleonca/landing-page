@@ -57,9 +57,9 @@ header.hero .btn-outline-primary:hover {
   color: #ffffff;
 }
 
-/* =========================
+/*
    CARD DERECHA (UI MOCK)
-========================= */
+ */
 .hero-card {
   max-width: 520px;
   border-radius: 1.25rem;
@@ -344,9 +344,9 @@ section#features {
     font-size: 14px;
     line-height: 1.6;
   }
-  /* =========================
+  /*
    FEATURES 1 (texto + imagen)
-========================= */
+ */
 .features-1{
     background: #fff;
     position: relative;
@@ -399,7 +399,7 @@ section#features {
     box-shadow: 0 25px 60px rgba(15, 23, 42, 0.12);
   }
   
-  /* posiciona el play en la esquina como el diseño */
+  /* posiciona el play en la esquina */
   .features-play{
     top: 14px;
     left: 14px;
@@ -424,9 +424,9 @@ section#features {
   .cs-av-text{
     background: linear-gradient(135deg, #e5edff, #c7d2fe);
   }
-  /* =========================
+  /* 
    CARDS SHOWCASE (sección abajo)
-========================= */
+*/
 .cards-showcase{
     background: #fff;
     position: relative;
@@ -606,7 +606,7 @@ section#features {
     font-size: 16px;
   }
   
-  /* layout spacing like floating cards */
+  
   @media (min-width: 992px){
     .cards-showcase .col-lg-4:nth-child(1){
       margin-top: 30px;
@@ -620,9 +620,8 @@ section#features {
   }
 
 
-  /* =========================
-   CTA STRIP
-========================= */
+  /* 
+   CTA  */
 .cta-strip{
     background: #fff;
   }
@@ -664,9 +663,9 @@ section#features {
     color: #0f172a;
   }
 
-  /* =========================
+  /*
    AWARDS SECTION
-========================= */
+ */
 .awards-section{
     background: #f6f8fc;
     padding: 90px 0;
@@ -687,12 +686,12 @@ section#features {
     font-size: clamp(18px, 2vw, 22px);
   }
   
-  /* =========================
+  /* 
      5 cards in one row (desktop)
-  ========================= */
+ */
   .awards-row{
     display: flex;
-    flex-wrap: nowrap;     /* NO saltos de línea */
+    flex-wrap: nowrap;    
     gap: 16px;
     justify-content: center;
     align-items: stretch;
@@ -702,7 +701,7 @@ section#features {
   .award-col{
     flex: 0 0 18%;
     max-width: 18%;
-    min-width: 170px;      /* para que no se aplasten feo */
+    min-width: 170px;      
   }
   
   /* card */
@@ -835,7 +834,7 @@ section#features {
     display: none;
   }
   
-  /* Pon + y - como en el diseño */
+
   .faq-accordion .accordion-button{
     position: relative;
     padding-right: 44px;
@@ -874,23 +873,23 @@ section#features {
     text-decoration: none;
     font-weight: 500;
   }
-  /* =========================
+  /* 
    FOOTER + DIAGONAL TOP
-========================= */
+ */
 .site-footer{
     position: relative;
-    background: #12163f; /* azul marino como screenshot */
+    background: #12163f;
     color: #fff;
     padding: 90px 0 28px;
     overflow: hidden;
   }
   
-  /* 👇 la franja chueca arriba del footer */
+
   .site-footer::before{
     content:"";
     position: absolute;
     left: 0;
-    top: -80px;          /* sube la diagonal */
+    top: -80px;         
     width: 100%;
     height: 120px;
     background: #12163f;
@@ -898,7 +897,6 @@ section#features {
     z-index: 0;
   }
   
-  /* todo el contenido encima */
   .site-footer > .container-custom{
     position: relative;
     z-index: 1;
