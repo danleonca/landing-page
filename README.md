@@ -12,6 +12,7 @@ A continuación se muestran algunas capturas de cómo se ve actualmente el sitio
 
 ![Home](./screenshots/home.png)
 ![Features](./screenshots/features.png)
+![Features](./screenshots/feature2.png)
 ![Awards](./screenshots/awards.png)
 ![FAQ](./screenshots/faq.png)
 ![Footer](./screenshots/footer.png)
