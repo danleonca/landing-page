@@ -1,0 +1,1024 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+  }
+  
+/* 
+   HERO (HEADER)
+ */
+header.hero {
+
+  background: #0d6efd; /* azul principal */
+  color: white;
+
+  /* Corte diagonal disparejo */
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 88%,
+    0 100%
+  );
+
+  /* espacio interior */
+  padding-bottom: 120px;
+}
+
+/*
+   TEXTO DENTRO DEL HERO
+ */
+header.hero h1 {
+  line-height: 1.2;
+}
+
+header.hero .text-secondary {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+/*
+   BOTONES EN HERO */
+header.hero .btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+header.hero .btn-outline-primary {
+  border-color: rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+}
+
+header.hero .btn-outline-primary:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+/* =========================
+   CARD DERECHA (UI MOCK)
+========================= */
+.hero-card {
+  max-width: 520px;
+  border-radius: 1.25rem;
+}
+
+/* 
+ (FEATURES)
+*/
+section#features {
+  background: #ffffff;
+  position: relative;
+  z-index: 1;
+}
+
+/* 
+   RESPONSIVE AJUSTES
+ */
+@media (max-width: 991px) {
+  header.hero {
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% 92%,
+      0 100%
+    );
+    padding-bottom: 160px;
+  }
+}
+
+.container-custom {
+    max-width: 1240px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+ /* Fondo azul de la navbar */
+.custom-navbar {
+    background-color: #0d6efd;
+    padding: 0.8rem 1rem;
+    margin-bottom: .75rem;
+  }
+  
+  /* Logo más pequeño y centrado en línea */
+  .logo-img {
+    width: 90px;
+    height: auto;
+  }
+  
+  /* Estilo de links principales */
+  .nav-link {
+    font-weight: 500;
+    font-size: 1rem;
+    text-transform: none;
+    padding: 0.5rem 0.75rem;
+  }
+  
+  /* Hover y activo */
+  .nav-link:hover {
+    color: #e6e6e6 !important;
+  }
+  
+  /* Botones de la derecha */
+  .btns-right .nav-link {
+    font-weight: 500;
+    font-size: 1rem;
+  }
+  
+  .btn-buy {
+    background-color: #ffffff;
+    color: #0d6efd;
+    font-weight: 600;
+    border-radius: 0.4rem;
+    padding: 0.4rem 1rem;
+    border: none;
+  }
+  
+  .btn-buy:hover {
+    background-color: #f8f8f8;
+    color: #0056b3;
+  }
+  
+  /* Navbar-toggler icon color blanco */
+  .navbar-toggler-icon {
+    filter: invert(1);
+  }
+/* CONTENEDOR Manage Cards — forma especial */
+.manage-card-container {
+    background-color: #ffffff;
+    border-radius: 0.6rem 0.6rem 5.6rem  0.6rem ; 
+    padding: 2rem;
+  }
+  
+  /* TARJETA DE CRÉDITO */
+  .credit-card {
+    background: linear-gradient(135deg, #2b2350, #2e205f);
+    border-radius: 1.2rem;
+    padding: 1.8rem 1.8rem;
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+  }
+  
+  /* LOGO + NÚMERO alineados */
+  .card-logo {
+    width: 60px;
+    height: auto;
+  }
+  
+  /* Número de tarjeta */
+  .card-number {
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+  }
+  
+  /* Transacciones */
+  .transactions .border-bottom {
+    border-color: #e6e6e6 !important;
+  }
+  
+  /* Transacción texto */
+  .transactions .fw-bold {
+    font-size: 1rem;
+  }
+  
+  /* Botón “Add new” */
+  .btn-outline-secondary {
+    color: #4d4d4d;
+    border-radius: 0.5rem;
+    border-color: #d1d1d1;
+  }
+  
+  .btn-outline-secondary:hover {
+    background-color: #f8f9fa;
+  }
+
+  .badge {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.6rem;
+  }
+  /* LEFT CARD */
+.ap-card{
+    background: #fff;
+    border-radius: 16px;
+    border: 1px solid rgba(0,0,0,0.06);
+    overflow: hidden;
+  }
+  
+  .ap-card-body{
+    padding: 22px 22px 10px 22px;
+  }
+  
+  .ap-title{
+    color: #0f172a;
+    font-weight: 700;
+  }
+  
+  .ap-list .ap-item{
+    margin-bottom: 30px;
+  }
+  
+  .ap-link{
+    color: #334155;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  
+  .ap-link:hover{
+    text-decoration: underline;
+  }
+  
+  /* IMAGE SIDE */
+  .ap-media{
+    position: relative;
+    padding: 16px 16px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .ap-img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+
+    position: relative;
+    top: -40px;
+    right: -48px;  
+  z-index: 3;
+
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.18);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+  }
+  
+  /* Play button overlay */
+  .ap-play{
+    position: absolute;
+    top: -8px;
+    right: -16px;
+    z-index: 4;
+    background: rgba(255,255,255,0.95);
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-size: 12px;
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  .ap-card, .ap-media, .ap-card .row, .ap-card .col-12, .ap-card .col-md-6 {
+    overflow: visible !important;
+  }
+  
+  .ap-play-icon{
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(0,0,0,0.15);
+    font-size: 11px;
+  }
+  
+  /* Bottom row + progress */
+  .ap-bottom{
+    padding: 14px 22px 18px 22px;
+    border-top: 1px solid rgba(0,0,0,0.06);
+  }
+  
+  .ap-bottom-left{
+    color: #0f172a;
+    font-size: 12px;
+  }
+  
+  .ap-time{
+    color: #64748b;
+    font-size: 12px;
+  }
+  
+  .ap-arrow{
+    color: #94a3b8;
+    font-size: 18px;
+    line-height: 1;
+  }
+  
+  .ap-progress{
+    height: 2px;
+    background: rgba(15, 23, 42, 0.12);
+    position: relative;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  
+  .ap-progress::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 72%;
+    background: #f59e0b; 
+    border-radius: 999px;
+  }
+  
+  /* RIGHT SIDE */
+  .tools-badge{
+    background: rgba(245, 158, 11, 0.16);
+    color: #b45309;
+    font-weight: 600;
+    padding: 6px 12px;
+  }
+
+  
+  .right-desc{
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  /* =========================
+   FEATURES 1 (texto + imagen)
+========================= */
+.features-1{
+    background: #fff;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* Badge verde */
+  .features-badge{
+    background: rgba(16, 185, 129, 0.16);
+    color: #047857;
+    font-weight: 600;
+    padding: 8px 14px;
+  }
+ 
+ 
+  
+  /* Bullets */
+  .features-list{
+    color: #10b981;
+    font-weight: 500;
+  }
+  
+  .check-pill{
+    width: 22px;
+    height: 22px;
+    border-radius: 7px;
+    background: rgba(16,185,129,0.18);
+    color: #10b981;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    flex: 0 0 auto;
+  }
+  
+  /* Media */
+  .features-media{
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    max-width: 520px;
+    margin-left: auto; 
+  }
+  
+  .features-img{
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    display: block;
+    box-shadow: 0 25px 60px rgba(15, 23, 42, 0.12);
+  }
+  
+  /* posiciona el play en la esquina como el diseño */
+  .features-play{
+    top: 14px;
+    left: 14px;
+    right: auto;
+  }
+
+  .cs-av{
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    border: 2px solid #fff;
+    margin-left: -8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #e2e8f0;
+    color: #0f172a;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .cs-av-text{
+    background: linear-gradient(135deg, #e5edff, #c7d2fe);
+  }
+  /* =========================
+   CARDS SHOWCASE (sección abajo)
+========================= */
+.cards-showcase{
+    background: #fff;
+    position: relative;
+  }
+  
+  .cs-card{
+    background: #fff;
+    border: 1px solid rgba(0,0,0,0.06);
+    border-radius: 16px;
+    padding: 18px;
+  }
+  
+  .cs-stack{
+    display: grid;
+    gap: 16px;
+  }
+  
+  /* LEFT person card */
+  .cs-person{
+    padding: 0;
+    overflow: hidden;
+  }
+  
+  .cs-photo{
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+  }
+  
+  .cs-person-row{
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .cs-avatar{
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: #0f172a;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 12px;
+  }
+  
+  .cs-name{
+    font-weight: 600;
+    color: #0f172a;
+  }
+  
+  .cs-icon{
+    color: #94a3b8;
+    font-size: 18px;
+  }
+  
+  /* mini card */
+  .cs-mini{
+    padding: 16px;
+  }
+  
+  .cs-check{
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    background: rgba(16,185,129,0.15);
+    color: #10b981;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+  }
+  
+  .cs-mini-title{
+    font-weight: 700;
+    color: #0f172a;
+  }
+  
+  .cs-mini-desc{
+    color: #64748b;
+    font-size: 13px;
+  }
+  
+  /* CENTER rating */
+  .cs-rating{
+    text-align: center;
+    padding: 26px 22px;
+  }
+  
+  .cs-brand{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+  }
+  
+  .cs-brand-logo{
+    height: 22px;
+    width: auto;
+  }
+  
+  .cs-stars{
+    color: #f59e0b;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin: 8px 0 10px;
+  }
+  
+  .cs-star-muted{
+    color: rgba(245, 158, 11, 0.35);
+  }
+  
+  .cs-score{
+    font-weight: 700;
+    color: #0f172a;
+  }
+  
+  .cs-sub{
+    color: #64748b;
+    font-size: 13px;
+  }
+  
+  /* RIGHT kit */
+  .cs-kit{
+    text-align: center;
+    padding: 24px 18px;
+  }
+  
+  .cs-kit-top{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 14px;
+  }
+  
+  .cs-infinity{
+    width: 54px;
+    height: 54px;
+    border-radius: 999px;
+    border: 1px solid rgba(0,0,0,0.08);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    color: #0f172a;
+  }
+  
+  .cs-kit-title{
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 14px;
+  }
+  
+  .cs-avatars{
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    margin-bottom: 18px;
+  }
+  
+  .cs-av{
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    object-fit: cover;
+    border: 2px solid #fff;
+    margin-left: -8px;
+  }
+  
+  .cs-kit-actions{
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    color: #94a3b8;
+    font-size: 16px;
+  }
+  
+  /* layout spacing like floating cards */
+  @media (min-width: 992px){
+    .cards-showcase .col-lg-4:nth-child(1){
+      margin-top: 30px;
+    }
+    .cards-showcase .col-lg-4:nth-child(2){
+      margin-top: 0px;
+    }
+    .cards-showcase .col-lg-4:nth-child(3){
+      margin-top: 70px;
+    }
+  }
+
+
+  /* =========================
+   CTA STRIP
+========================= */
+.cta-strip{
+    background: #fff;
+  }
+  
+  .cta-card{
+    background: #141845; /* azul marino */
+    border-radius: 5px 50px 5px 50px; 
+    padding: 26px 28px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+    max-width: 1100px;          
+  }
+  
+  .cta-title{
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  .cta-desc{
+    color: rgba(255,255,255,0.72);
+    font-size: 12px;
+    line-height: 1.6;
+    max-width: 560px;
+  }
+  
+  .cta-btn{
+    background: rgba(255,255,255,0.95);
+    color: #0f172a;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-weight: 500;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  
+  .cta-btn:hover{
+    background: #ffffff;
+    color: #0f172a;
+  }
+
+  /* =========================
+   AWARDS SECTION
+========================= */
+.awards-section{
+    background: #f6f8fc;
+    padding: 90px 0;
+  }
+  
+  /* badge */
+  .awards-badge{
+    background: rgba(37, 99, 235, 0.14);
+    color: #2563eb;
+    font-weight: 600;
+    padding: 8px 14px;
+  }
+  
+  /* title */
+  .awards-title{
+    color: #0f172a;
+    font-weight: 400;
+    font-size: clamp(18px, 2vw, 22px);
+  }
+  
+  /* =========================
+     5 cards in one row (desktop)
+  ========================= */
+  .awards-row{
+    display: flex;
+    flex-wrap: nowrap;     /* NO saltos de línea */
+    gap: 16px;
+    justify-content: center;
+    align-items: stretch;
+  }
+  
+  /* wrapper de cada card */
+  .award-col{
+    flex: 0 0 18%;
+    max-width: 18%;
+    min-width: 170px;      /* para que no se aplasten feo */
+  }
+  
+  /* card */
+  .award-card{
+    background: #fff;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-radius: 16px;
+    padding: 22px 16px;
+    height: 100%;
+    box-shadow: 0 18px 50px rgba(15, 23, 42, 0.06);
+  }
+  
+  /* logos */
+  .award-logo{
+    height: 28px;
+    width: auto;
+  }
+  
+  .award-logo-lg{
+    height: 34px;
+    width: auto;
+  }
+  
+  /* stars / rating */
+  .award-stars{
+    color: #f59e0b;
+    letter-spacing: 2px;
+    font-size: 14px;
+  }
+  
+  .star-muted{
+    color: rgba(245, 158, 11, 0.35);
+  }
+  
+  .award-score{
+    color: #0f172a;
+    font-weight: 700;
+    margin-bottom: 6px;
+    font-size: 14px;
+  }
+  
+  .award-sub{
+    color: #64748b;
+    font-size: 13px;
+  }
+  
+  /* text cards */
+  .award-text{
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+  
+  /* link "Learn more" underline */
+  .award-link{
+    color: #0f172a;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    padding-bottom: 4px;
+    border-bottom: 3px solid rgba(37, 99, 235, 0.35);
+  }
+  
+  .award-link:hover{
+    border-bottom-color: #2563eb;
+  }
+  
+  /* =========================
+     Responsive
+     - tablet: 2 por fila
+     - mobile: 1 por fila
+  ========================= */
+  @media (max-width: 991px){
+    .awards-row{
+      flex-wrap: wrap;
+    }
+    .award-col{
+      flex: 0 0 calc(50% - 8px);
+      max-width: calc(50% - 8px);
+      min-width: 0;
+    }
+  }
+  
+  @media (max-width: 575px){
+    .award-col{
+      flex: 0 0 100%;
+      max-width: 100%;
+    }
+  }
+
+  /*acordeon */
+
+  .faq-section{
+  background: #fff;
+}
+
+.faq-title{
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.faq-sub{
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* Quita estilo default accordion */
+.faq-accordion .accordion-item{
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+  }
+  
+  .faq-accordion .accordion-item + .accordion-item{
+    margin-top: 10px;
+  }
+  
+  .faq-accordion .accordion-button{
+    background: #fff;
+    color: #0f172a;
+    font-weight: 500;
+    font-size: 13px;
+    padding: 14px 16px;
+    box-shadow: none;
+  }
+  
+  /* Quita el icono default de Bootstrap */
+  .faq-accordion .accordion-button::after{
+    display: none;
+  }
+  
+  /* Pon + y - como en el diseño */
+  .faq-accordion .accordion-button{
+    position: relative;
+    padding-right: 44px;
+  }
+  
+  .faq-accordion .accordion-button::before{
+    content: "+";
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  .faq-accordion .accordion-button:not(.collapsed)::before{
+    content: "–";
+  }
+  
+  /* body */
+  .faq-accordion .accordion-body{
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+    padding: 12px 16px 16px;
+  }
+  
+  .faq-cta-title{
+    color: #64748b;
+    font-size: 13px;
+  }
+  
+  .faq-link{
+    color: #0f172a;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  /* =========================
+   FOOTER + DIAGONAL TOP
+========================= */
+.site-footer{
+    position: relative;
+    background: #12163f; /* azul marino como screenshot */
+    color: #fff;
+    padding: 90px 0 28px;
+    overflow: hidden;
+  }
+  
+  /* 👇 la franja chueca arriba del footer */
+  .site-footer::before{
+    content:"";
+    position: absolute;
+    left: 0;
+    top: -80px;          /* sube la diagonal */
+    width: 100%;
+    height: 120px;
+    background: #12163f;
+    clip-path: polygon(0 65%, 100% 0, 100% 100%, 0 100%);
+    z-index: 0;
+  }
+  
+  /* todo el contenido encima */
+  .site-footer > .container-custom{
+    position: relative;
+    z-index: 1;
+  }
+  
+  .footer-top{
+    padding-bottom: 18px;
+  }
+  
+  .footer-headline{
+    font-weight: 600;
+    font-size: 16px;
+    margin: 0;
+  }
+  
+  .footer-sub{
+    color: rgba(255,255,255,0.65);
+    font-size: 12px;
+  }
+  
+  .footer-divider{
+    border-color: rgba(255,255,255,0.08);
+    opacity: 1;
+    margin: 18px 0;
+  }
+  
+  .footer-btn-secondary{
+    background: rgba(255,255,255,0.10);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  
+  .footer-btn-secondary:hover{
+    background: rgba(255,255,255,0.16);
+    color: #fff;
+  }
+  
+  .footer-btn-primary{
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  
+  /* Brand */
+  .footer-logo{
+    font-weight: 800;
+    font-size: 22px;
+    letter-spacing: -0.02em;
+  }
+  
+  .footer-desc{
+    color: rgba(255,255,255,0.65);
+    font-size: 12px;
+    line-height: 1.6;
+    max-width: 320px;
+  }
+  
+  .footer-social{
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.15);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-size: 12px;
+  }
+  
+  .footer-social:hover{
+    background: rgba(255,255,255,0.10);
+    color: #fff;
+  }
+  
+  /* columns */
+  .footer-col-title{
+    font-weight: 600;
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: rgba(255,255,255,0.9);
+  }
+  
+  .footer-list{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+  }
+  
+  .footer-list a{
+    color: rgba(255,255,255,0.65);
+    text-decoration: none;
+    font-size: 12px;
+  }
+  
+  .footer-list a:hover{
+    color: #fff;
+  }
+  
+  /* bottom */
+  .footer-copy{
+    color: rgba(255,255,255,0.6);
+    font-size: 12px;
+  }
+  
+  .footer-bottom-links a{
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-size: 12px;
+  }
+  
+  .footer-bottom-links a:hover{
+    color: #fff;
+  }
+  
+  
